@@ -1,5 +1,3 @@
-
-# TinyCrypt Cryptographic Library  
 Copyright (C) 2017 by Intel Corporation, All Rights Reserved.
 
 ## Overview
